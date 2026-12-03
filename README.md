@@ -7,10 +7,10 @@ commands. No GitHub account needed. ✨
 ## 📦 Install
 
 ```powershell
-scoop bucket add noddi https://github.com/noddi-tech/scoop-bucket
-scoop install noddi/noddi
-scoop install noddi/dekkfix   # if you are a Dekkfix customer
-scoop install noddi/navio     # Navio staff and partners
+scoop bucket add navio https://github.com/noddi-tech/scoop-bucket
+scoop install navio/noddi
+scoop install navio/dekkfix   # if you are a Dekkfix customer
+scoop install navio/navio     # Navio staff and partners
 ```
 
 No Scoop yet? See [scoop.sh](https://scoop.sh). On macOS or Linux, use
