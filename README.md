@@ -1,7 +1,7 @@
 # 🚗 Noddi & Dekkfix in your terminal, on Windows
 
 Book a tire change, check your tire hotel or move a visit, without opening a
-browser. This is the public Scoop bucket for the **`noddi`** and **`dekkfix`**
+browser. This is the public Scoop bucket for the **`noddi`**, **`dekkfix`** and **`navio`**
 commands. No GitHub account needed. ✨
 
 ## 📦 Install
@@ -10,6 +10,7 @@ commands. No GitHub account needed. ✨
 scoop bucket add noddi https://github.com/noddi-tech/scoop-bucket
 scoop install noddi/noddi
 scoop install noddi/dekkfix   # if you are a Dekkfix customer
+scoop install noddi/navio     # Navio staff and partners
 ```
 
 No Scoop yet? See [scoop.sh](https://scoop.sh). On macOS or Linux, use

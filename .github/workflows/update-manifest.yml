@@ -17,6 +17,7 @@ on:
         required: true
         type: choice
         options:
+          - navio
           - noddi
           - dekkfix
       tag:
@@ -44,7 +45,7 @@ jobs:
         run: |
           set -euo pipefail
           case "$APP" in
-            noddi|dekkfix) ;;
+            navio|noddi|dekkfix) ;;
             *) echo "::error::Unknown manifest: '${APP}'"; exit 1 ;;
           esac
           case "$TAG" in
