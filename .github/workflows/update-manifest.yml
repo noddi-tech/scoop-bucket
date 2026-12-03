@@ -2,7 +2,7 @@ name: update manifest
 
 # Sets a manifest to one release. noddi-backend-api's ncli-binary-publish
 # workflow attaches the Windows binaries to a navio-cli-<version> release in
-# noddi-tech/homebrew-cli, then its release-publish step sends
+# noddi-tech/homebrew-tap, then its release-publish step sends
 # repository_dispatch update-manifest with client_payload { app, tag }.
 # Everything it reads is public, so the job needs only this repository's token.
 
@@ -66,7 +66,7 @@ jobs:
           set -euo pipefail
           VERSION="${TAG#navio-cli-}"
           ASSET="${APP}-${VERSION}-windows-x86_64.exe"
-          URL="https://github.com/noddi-tech/homebrew-cli/releases/download/${TAG}/${ASSET}"
+          URL="https://github.com/noddi-tech/homebrew-tap/releases/download/${TAG}/${ASSET}"
           # The release assets can land a little after the dispatch.
           for attempt in 1 2 3 4 5 6; do
             if curl -fsSL --retry 3 -o "${RUNNER_TEMP}/${ASSET}" "$URL"; then

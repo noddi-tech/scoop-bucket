@@ -1,23 +1,23 @@
 {
     "version": "0.0.0",
     "description": "Command-line client for Noddi bookings",
-    "homepage": "https://github.com/noddi-tech/scoop-cli",
+    "homepage": "https://github.com/noddi-tech/scoop-bucket",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/noddi-tech/homebrew-cli/releases/download/navio-cli-0.0.0/noddi-0.0.0-windows-x86_64.exe#/noddi.exe",
+            "url": "https://github.com/noddi-tech/homebrew-tap/releases/download/navio-cli-0.0.0/noddi-0.0.0-windows-x86_64.exe#/noddi.exe",
             "hash": "0000000000000000000000000000000000000000000000000000000000000000"
         }
     },
     "bin": "noddi.exe",
     "checkver": {
-        "github": "https://github.com/noddi-tech/homebrew-cli",
+        "github": "https://github.com/noddi-tech/homebrew-tap",
         "regex": "navio-cli-([\\d.]+)"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/noddi-tech/homebrew-cli/releases/download/navio-cli-$version/noddi-$version-windows-x86_64.exe#/noddi.exe"
+                "url": "https://github.com/noddi-tech/homebrew-tap/releases/download/navio-cli-$version/noddi-$version-windows-x86_64.exe#/noddi.exe"
             }
         }
     }
