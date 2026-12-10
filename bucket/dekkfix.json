@@ -1,12 +1,12 @@
 {
-    "version": "0.0.0",
+    "version": "0.3.1",
     "description": "Command-line client for Dekkfix bookings",
     "homepage": "https://github.com/noddi-tech/scoop-bucket",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/noddi-tech/homebrew-tap/releases/download/navio-cli-0.0.0/dekkfix-0.0.0-windows-x86_64.exe#/dekkfix.exe",
-            "hash": "0000000000000000000000000000000000000000000000000000000000000000"
+            "url": "https://github.com/noddi-tech/homebrew-tap/releases/download/navio-cli-0.3.1/dekkfix-0.3.1-windows-x86_64.exe#/dekkfix.exe",
+            "hash": "93ff091b39cf5eefd6b6cbc96fd58ab68b947e400ec41376dbbd7fa2d12e23df"
         }
     },
     "bin": "dekkfix.exe",
