@@ -1,12 +1,12 @@
 {
-    "version": "0.3.1",
+    "version": "0.4.0",
     "description": "Command-line client for Navio bookings",
     "homepage": "https://github.com/noddi-tech/scoop-bucket",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/noddi-tech/homebrew-tap/releases/download/navio-cli-0.3.1/navio-0.3.1-windows-x86_64.exe#/navio.exe",
-            "hash": "93ff091b39cf5eefd6b6cbc96fd58ab68b947e400ec41376dbbd7fa2d12e23df"
+            "url": "https://github.com/noddi-tech/homebrew-tap/releases/download/navio-cli-0.4.0/navio-0.4.0-windows-x86_64.exe#/navio.exe",
+            "hash": "6d1970757a8796db079f1ddc611354620cf207f6dc7ffad9c7237bed00d45010"
         }
     },
     "bin": "navio.exe",
