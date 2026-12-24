@@ -7,14 +7,14 @@ commands. No GitHub account needed. ✨
 ## 📦 Install
 
 ```powershell
-scoop bucket add navio https://github.com/noddi-tech/scoop-bucket
+scoop bucket add navio https://github.com/navio-tech/scoop-bucket
 scoop install navio/noddi
 scoop install navio/dekkfix   # if you are a Dekkfix customer
 scoop install navio/navio     # Navio staff and partners
 ```
 
 No Scoop yet? See [scoop.sh](https://scoop.sh). On macOS or Linux, use
-[Homebrew](https://github.com/noddi-tech/homebrew-tap) instead. 🍺
+[Homebrew](https://github.com/navio-tech/homebrew-tap) instead. 🍺
 
 ## 🔐 Sign in
 
@@ -68,6 +68,6 @@ Contact Noddi customer service through the app or at
 ---
 
 <sub>🏗️ The binaries are attached to `navio-cli-<version>` releases in
-[noddi-tech/homebrew-tap](https://github.com/noddi-tech/homebrew-tap/releases),
+[navio-tech/homebrew-tap](https://github.com/navio-tech/homebrew-tap/releases),
 and the [`update-manifest`](.github/workflows/update-manifest.yml) workflow
 sets each manifest's version, url and hash from it.</sub>
